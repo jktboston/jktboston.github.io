@@ -60,9 +60,9 @@ During the 2019-2020 and 2020-2021 academic years, I completed the BGSU Teaching
 <br>
 <br>
 <br>
-<a href="https://www.dropbox.com/scl/fi/t5xtcwmoo03ttk0sclmqu/POLS1200_project-31.pdf?rlkey=uyxrtaslzqge2ce74m8ff469q&dl=0" target="_blank">1007</a>
+<a href="https://www.dropbox.com/scl/fi/ia4cail05rrljbszeg8ts/Autography_Labels-1.pdf?rlkey=i9h2dcslxjlfjtpt2oz65h4po&dl=0" target="_blank">list</a>
 
-<a href="https://www.dropbox.com/scl/fi/fss3huwl4l0vcn0k1ri88/POLS1200_project-31-copy.pdf?rlkey=lokf41el0nwd0rw1d6ana9z9n&dl=0" target="_blank">1008</a>
+
 
 
 
